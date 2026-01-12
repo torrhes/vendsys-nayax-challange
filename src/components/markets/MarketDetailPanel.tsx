@@ -358,7 +358,7 @@ export function MarketDetailPanel({ onBack }: MarketDetailPanelProps) {
                     variant="outline"
                     size="sm"
                     className="mt-5"
-                    onClick={() => toast.info('Queue viewer coming soon')}
+                    onClick={() => toast.info('coming soon')}
                   >
                     {t('markets.showQueue')}
                   </Button>

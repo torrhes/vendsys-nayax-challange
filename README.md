@@ -1,73 +1,80 @@
-# React + TypeScript + Vite
+# Vendsys Nayax Challenge (Frontend)
+    This repository contains a small React + TypeScript frontend built with Vite. It implements a responsive admin-style UI for managing companies, markets, and POS assets. The UI uses ShadCN components and TailwindCSS for styling, with some custom UI wrappers under `src/components/ui`.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+    This README documents how to run the project locally, explains a few design decisions taken during development, and lists assumptions and current limitations.
 
-Currently, two official plugins are available:
+## Tech stack
+    - React 19 + TypeScript
+    - Vite (dev server and build)
+    - TailwindCSS for styles
+    - ShadCN UI components (tabs, select, scroll-area, etc.)
+    - react-i18next for localization (locales in `src/locales`)
+    - Sonner for toasts
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Getting started
 
-## React Compiler
+    Prerequisites
+    - Node.js (recommended 18+)
+    - npm (or any Node package manager)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+    Install dependencies
 
-## Expanding the ESLint configuration
+    ```bash
+    npm install
+    ```
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+    Run development server (hot reload)
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+    ```bash
+    npm run dev
+    ```
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+    Build for production
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+    ```bash
+    npm run build
+    ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+    Preview production build
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+    ```bash
+    npm run preview
+    ```
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+    Lint the project
+
+    ```bash
+    npm run lint
+    ```
+
+## Project structure (high level)
+
+    - `src/` — application source
+      - `components/` — UI components grouped by feature and `ui` primitives wrappers
+      - `pages/` — top-level route pages
+      - `hooks/` — small reusable hooks (`useAppState`, `use-mobile`, `use-toast`, etc.)
+      - `data/` — mock data used by the demo UI
+      - `locales/` — i18n JSON files
+      - `lib/` — small utilities (e.g. `i18n.ts`, `utils.ts`)
+
+## Design decisions and notes
+    - Single-page React app with client-side routing: Vite + React gives a fast local dev experience.
+    - TypeScript: chosen for safer refactors and clearer interfaces (types live in `src/types`).
+    - TailwindCSS + utility-first styling: quick to iterate UI and maintain consistent spacing/colors.
+    - Spacing & design tokens: focused on consistent spacing and adhered to a style guide by creating a small token system for the company's fonts and colors (design tokens). This helps keep typography, color, and spacing consistent across components.
+    - ShadCN UI components: accessibility-minded components are wrapped in `src/components/ui/*` to provide consistent styling and a small API surface across the app (e.g. `Tabs`, `ScrollArea`, `Select`).
+    - Local UI state: `useAppState` is used as a lightweight app-wide state holder for selected company/market and modal visibility. There is no remote API wiring in this challenge — data is provided by `src/data/mockData.ts`..
+    - Inputs, tabs and information distribution: attention was paid to input and tab styling (matching the provided screenshots/prints) and to the visual distribution of information within panels to make details easy to scan on different screen sizes.
+
+  ## Assumptions & limitations
+
+  - Mock data only: The app uses `mockMarkets` and local mock files. There is no backend or persistent storage.
+  - Limited validation: Forms are mostly controlled but do not include comprehensive validation rules in this challenge.
+  - Not fully production hardened: This is a UI-focused challenge — error handling, auth, and API integration are out of scope.
+
+  ## Where to look in the code
+
+  - `src/components/markets/MarketDetailPanel.tsx` — market details, tabs and scroll area.
+  - `src/components/markets/MarketsListPanel.tsx` — market list, filtering and selection.
+  - `src/components/ui/` — UI wrappers for ShadCN components (tabs, scroll-area, input, select, etc.).
+  - `src/hooks/useAppState.tsx` — lightweight app state used across layout and panels.
