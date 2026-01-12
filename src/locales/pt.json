@@ -1,0 +1,97 @@
+{
+  "common": {
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "delete": "Excluir",
+    "edit": "Editar",
+    "add": "Adicionar",
+    "search": "Buscar",
+    "loading": "Carregando...",
+    "noResults": "Nenhum resultado encontrado",
+    "confirm": "Confirmar",
+    "yes": "Sim",
+    "no": "Não",
+    "active": "Ativo",
+    "inactive": "Inativo",
+    "all": "Todos",
+    "back": "Voltar"
+  },
+  "header": {
+    "search": "Buscar...",
+    "profile": "Perfil",
+    "settings": "Configurações",
+    "logout": "Sair",
+    "language": "Idioma"
+  },
+  "actions": {
+    "new": "Novo",
+    "delete": "Excluir",
+    "audit": "Auditoria",
+    "help": "Ajuda",
+    "comingSoon": "Em breve"
+  },
+  "sidebar": {
+    "operators": "Operadores",
+    "companies": "Empresas",
+    "collapse": "Recolher barra lateral",
+    "expand": "Expandir barra lateral",
+    "addOperator": "Adicionar Operador",
+    "parentOperator": "Operador Pai",
+    "selectParent": "Selecionar operador pai",
+    "operatorName": "Nome do Operador",
+    "enterOperatorName": "Digite o nome do operador",
+    "addAccount": "Adicionar Conta",
+    "selectOperator": "Selecionar Operador",
+    "accountName": "Nome da Conta",
+    "enterAccountName": "Digite o nome da conta"
+  },
+  "markets": {
+    "title": "Mercados",
+    "marketsInfo": "Info dos Mercados",
+    "posAssets": "Ativos de Ponto de Venda",
+    "region": "Região",
+    "includeInactive": "Incluir inativos",
+    "marketNumber": "Mercado #",
+    "mgmtNumber": "Número de Gestão",
+    "account": "Conta",
+    "location": "Localização",
+    "provider": "Provedor",
+    "providerConfig": "Configuração do provedor",
+    "hasPriceTags": "Possui etiquetas de preço",
+    "applyFee": "Aplicar taxa a recargas de conta",
+    "creditCardFee": "Taxa de cartão de crédito",
+    "creditCardFeePercent": "Taxa de cartão de crédito %",
+    "lastVdiMarketPush": "Último push VDI de mercado",
+    "lastVdiProductPush": "Último push VDI de produto",
+    "lastSaleReceived": "Última venda recebida",
+    "vdiProductsInQueue": "Produtos VDI na fila",
+    "showQueue": "Mostrar fila",
+    "addMarket": "Adicionar Mercado",
+    "editMarket": "Editar Mercado",
+    "deleteMarket": "Excluir Mercado",
+    "deleteConfirm": "Tem certeza que deseja excluir este mercado?",
+    "regions": {
+      "all": "(Todos)",
+      "north": "Norte",
+      "south": "Sul",
+      "east": "Leste",
+      "west": "Oeste"
+    }
+  },
+  "assets": {
+    "title": "Ativos de Ponto de Venda",
+    "assetNumber": "Ativo #",
+    "kioskId": "Id do Quiosque",
+    "serialNumber": "Número de Série",
+    "category": "Categoria",
+    "model": "Modelo",
+    "isCash": "É Dinheiro?",
+    "addAsset": "Adicionar Ativo"
+  },
+  "notifications": {
+    "saved": "Salvo com sucesso",
+    "deleted": "Excluído com sucesso",
+    "error": "Ocorreu um erro",
+    "created": "Criado com sucesso"
+  }
+}

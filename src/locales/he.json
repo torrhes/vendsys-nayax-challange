@@ -1,0 +1,97 @@
+{
+  "common": {
+    "save": "שמור",
+    "cancel": "ביטול",
+    "delete": "מחק",
+    "edit": "ערוך",
+    "add": "הוסף",
+    "search": "חיפוש",
+    "loading": "טוען...",
+    "noResults": "לא נמצאו תוצאות",
+    "confirm": "אישור",
+    "yes": "כן",
+    "no": "לא",
+    "active": "פעיל",
+    "inactive": "לא פעיל",
+    "all": "הכל",
+    "back": "חזור"
+  },
+  "header": {
+    "search": "חיפוש...",
+    "profile": "פרופיל",
+    "settings": "הגדרות",
+    "logout": "התנתקות",
+    "language": "שפה"
+  },
+  "actions": {
+    "new": "חדש",
+    "delete": "מחק",
+    "audit": "ביקורת",
+    "help": "עזרה",
+    "comingSoon": "בקרוב"
+  },
+  "sidebar": {
+    "operators": "מפעילים",
+    "companies": "חברות",
+    "collapse": "כווץ סרגל צד",
+    "expand": "הרחב סרגל צד",
+    "addOperator": "הוסף מפעיל",
+    "parentOperator": "מפעיל הורה",
+    "selectParent": "בחר מפעיל הורה",
+    "operatorName": "שם מפעיל",
+    "enterOperatorName": "הזן שם מפעיל",
+    "addAccount": "הוסף חשבון",
+    "selectOperator": "בחר מפעיל",
+    "accountName": "שם חשבון",
+    "enterAccountName": "הזן שם חשבון"
+  },
+  "markets": {
+    "title": "שווקים",
+    "marketsInfo": "מידע שווקים",
+    "posAssets": "נכסי נקודת מכירה",
+    "region": "אזור",
+    "includeInactive": "כולל לא פעילים",
+    "marketNumber": "שוק #",
+    "mgmtNumber": "מספר ניהול",
+    "account": "חשבון",
+    "location": "מיקום",
+    "provider": "ספק",
+    "providerConfig": "הגדרת ספק",
+    "hasPriceTags": "יש תגי מחיר",
+    "applyFee": "החל עמלה על הטענות חשבון",
+    "creditCardFee": "עמלת כרטיס אשראי",
+    "creditCardFeePercent": "עמלת כרטיס אשראי %",
+    "lastVdiMarketPush": "דחיפת VDI אחרונה לשוק",
+    "lastVdiProductPush": "דחיפת VDI אחרונה למוצר",
+    "lastSaleReceived": "מכירה אחרונה שהתקבלה",
+    "vdiProductsInQueue": "מוצרי VDI בתור",
+    "showQueue": "הצג תור",
+    "addMarket": "הוסף שוק",
+    "editMarket": "ערוך שוק",
+    "deleteMarket": "מחק שוק",
+    "deleteConfirm": "האם אתה בטוח שברצונך למחוק שוק זה?",
+    "regions": {
+      "all": "(הכל)",
+      "north": "צפון",
+      "south": "דרום",
+      "east": "מזרח",
+      "west": "מערב"
+    }
+  },
+  "assets": {
+    "title": "נכסי נקודת מכירה",
+    "assetNumber": "נכס #",
+    "kioskId": "מזהה קיוסק",
+    "serialNumber": "מספר סידורי",
+    "category": "קטגוריה",
+    "model": "דגם",
+    "isCash": "האם מזומן?",
+    "addAsset": "הוסף נכס"
+  },
+  "notifications": {
+    "saved": "נשמר בהצלחה",
+    "deleted": "נמחק בהצלחה",
+    "error": "אירעה שגיאה",
+    "created": "נוצר בהצלחה"
+  }
+}
