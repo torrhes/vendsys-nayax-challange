@@ -70,7 +70,7 @@ export function MainLayout({
   };
 
   return (
-    <div className="min-h-screen h-screen flex flex-col bg-background overflow-hidden">
+    <div className="min-h-screen h-screen flex flex-col bg-background overflow-x-hidden">
       <Header onSidebarToggle={() => setSidebarDrawerOpen(true)} />
 
       {showActionBar && (
