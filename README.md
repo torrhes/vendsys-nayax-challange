@@ -3,6 +3,8 @@
 This repository contains a small React + TypeScript frontend built with Vite. It implements a responsive admin-style UI for managing companies, markets, and POS assets. The UI uses ShadCN components and TailwindCSS for styling, with some custom UI wrappers under `src/components/ui`.
 This README documents how to run the project locally, explains a few design decisions taken during development, and lists assumptions and current limitations.
 
+You can view a deployed version of the project on Vercel [here](https://vendsys-nayax-challange.vercel.app/) 
+
 ## Tech stack
  - React 19 + TypeScript
  - Vite (dev server and build)
