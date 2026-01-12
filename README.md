@@ -1,0 +1,1 @@
+# vendsys-nayax-challange
