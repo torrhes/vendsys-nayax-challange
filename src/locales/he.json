@@ -14,7 +14,8 @@
     "active": "פעיל",
     "inactive": "לא פעיל",
     "all": "הכל",
-    "back": "חזור"
+    "back": "חזור",
+    "selectCompany": "בחר חברה מהסרגל הצדדי"
   },
   "header": {
     "search": "חיפוש...",

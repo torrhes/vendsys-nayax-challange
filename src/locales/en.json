@@ -14,7 +14,8 @@
     "active": "Active",
     "inactive": "Inactive",
     "all": "All",
-    "back": "Back"
+    "back": "Back",
+    "selectCompany": "Select a company from the sidebar"
   },
   "header": {
     "search": "Search...",

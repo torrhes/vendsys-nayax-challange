@@ -14,7 +14,8 @@
     "active": "Activo",
     "inactive": "Inactivo",
     "all": "Todos",
-    "back": "Volver"
+    "back": "Volver",
+    "selectCompany": "Seleccione una empresa de la barra lateral"
   },
   "header": {
     "search": "Buscar...",
@@ -70,6 +71,7 @@
     "editMarket": "Editar Mercado",
     "deleteMarket": "Eliminar Mercado",
     "deleteConfirm": "¿Está seguro que desea eliminar este mercado?",
+
     "regions": {
       "all": "(Todos)",
       "north": "Norte",

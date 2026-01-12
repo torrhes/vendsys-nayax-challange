@@ -68,7 +68,7 @@ export function MarketsListPanel({
         <p className="text-muted-foreground text-center text-sm">
           {t('common.noResults')}
           <br />
-          <span className="text-xs">Select a company from the sidebar</span>
+          <span className="text-xs">{t('common.selectCompany')}</span>
         </p>
       </div>
     );
@@ -77,7 +77,7 @@ export function MarketsListPanel({
   return (
     <div
       className={cn(
-        'bg-muted/30 flex flex-col shrink-0',
+        'bg-white flex flex-col shrink-0',
         isMobileOrTablet ? 'flex-1 w-full' : 'w-80 border-r'
       )}
     >

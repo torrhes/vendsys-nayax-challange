@@ -14,7 +14,8 @@
     "active": "Ativo",
     "inactive": "Inativo",
     "all": "Todos",
-    "back": "Voltar"
+    "back": "Voltar",
+    "selectCompany": "Selecione uma empresa ao lado"
   },
   "header": {
     "search": "Buscar...",

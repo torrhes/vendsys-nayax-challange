@@ -47,7 +47,7 @@ export function AppSidebar() {
     >
       <div className="h-12 flex items-center justify-between px-3 border-b border-sidebar-border">
         {!sidebarCollapsed && (
-          <span className="font-semibold text-sidebar-foreground text-sm">
+          <span className="font-semibold text-sidebar-foreground text-sm max-sm:text-xs">
             {t('sidebar.operators')}
           </span>
         )}

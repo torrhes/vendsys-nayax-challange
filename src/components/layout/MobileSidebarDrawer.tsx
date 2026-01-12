@@ -38,7 +38,7 @@ export function MobileSidebarDrawer({
     <Sheet open={open} onOpenChange={onOpenChange}>
       <SheetContent side="left" className="w-80 p-0 bg-sidebar">
         <SheetHeader className="h-14 px-4 border-b border-sidebar-border flex flex-row items-center justify-between">
-          <SheetTitle className="text-sidebar-foreground font-semibold">
+          <SheetTitle className="text-sidebar-foreground font-semibold text-sm">
             {t('sidebar.operators')}
           </SheetTitle>
         </SheetHeader>

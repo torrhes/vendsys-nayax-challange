@@ -80,83 +80,84 @@ export function MainLayout({
           onRegionChange={setRegionFilter}
         />
       )}
+      <div className="md:py-5 md:bg-[#F3F3F3]">
+        <div className="flex-1 flex overflow-hidden">
+          {showSidebar && isDesktop && <AppSidebar />}
 
-      <div className="flex-1 flex overflow-hidden">
-        {showSidebar && isDesktop && <AppSidebar />}
-
-        {isMobileOrTablet && (
-          <MobileSidebarDrawer
-            open={sidebarDrawerOpen}
-            onOpenChange={setSidebarDrawerOpen}
-          />
-        )}
-
-        {showMarketsPanel && selectedCompanyId && (
-          <>
-            {isDesktop && <MarketsListPanel regionFilter={regionFilter} />}
-            {isMobileOrTablet && mobileView === 'markets' && (
-              <MarketsListPanel
-                regionFilter={regionFilter}
-                onBack={handleBackToCompanies}
-                onMarketSelect={handleMarketSelected}
-              />
-            )}
-          </>
-        )}
-
-        {showDetailPanel &&
-          selectedMarketId &&
-          (isDesktop || mobileView === 'detail') && (
-            <MarketDetailPanel
-              onBack={isMobileOrTablet ? handleBackToMarkets : undefined}
+          {isMobileOrTablet && (
+            <MobileSidebarDrawer
+              open={sidebarDrawerOpen}
+              onOpenChange={setSidebarDrawerOpen}
             />
           )}
 
-        {!selectedCompanyId && children && (
-          <main className="flex-1 flex flex-col overflow-hidden">
-            {children}
-          </main>
-        )}
+          {showMarketsPanel && selectedCompanyId && (
+            <>
+              {isDesktop && <MarketsListPanel regionFilter={regionFilter} />}
+              {isMobileOrTablet && mobileView === 'markets' && (
+                <MarketsListPanel
+                  regionFilter={regionFilter}
+                  onBack={handleBackToCompanies}
+                  onMarketSelect={handleMarketSelected}
+                />
+              )}
+            </>
+          )}
 
-        {!selectedCompanyId && !children && (
-          <div className="flex-1 flex items-center justify-center bg-muted/20 p-6">
-            <p className="text-muted-foreground text-center">
-              {isMobileOrTablet
-                ? 'Tap the menu to select a company'
-                : 'Select a company from the sidebar'}
-            </p>
-          </div>
-        )}
+          {showDetailPanel &&
+            selectedMarketId &&
+            (isDesktop || mobileView === 'detail') && (
+              <MarketDetailPanel
+                onBack={isMobileOrTablet ? handleBackToMarkets : undefined}
+              />
+            )}
 
-        {isDesktop && selectedCompanyId && !selectedMarketId && (
-          <div className="flex-1 flex items-center justify-center bg-muted/20 p-6">
-            <p className="text-muted-foreground text-center">
-              Select a market to view details
-            </p>
-          </div>
-        )}
+          {!selectedCompanyId && children && (
+            <main className="flex-1 flex flex-col overflow-hidden">
+              {children}
+            </main>
+          )}
+
+          {!selectedCompanyId && !children && (
+            <div className="flex-1 flex items-center justify-center bg-muted/20 p-6">
+              <p className="text-muted-foreground text-center">
+                {isMobileOrTablet
+                  ? 'Tap the menu to select a company'
+                  : 'Select a company from the sidebar'}
+              </p>
+            </div>
+          )}
+
+          {isDesktop && selectedCompanyId && !selectedMarketId && (
+            <div className="flex-1 flex items-center justify-center bg-muted/20 p-6">
+              <p className="text-muted-foreground text-center">
+                Select a market to view details
+              </p>
+            </div>
+          )}
+        </div>
+
+        <AddMarketModal
+          open={isAddMarketModalOpen}
+          onOpenChange={(open: any) => !open && closeAddMarketModal()}
+          onMarketAdded={handleMarketAdded}
+        />
+
+        <AddOperatorModal
+          open={isAddOperatorModalOpen}
+          onOpenChange={(open: any) => !open && closeAddOperatorModal()}
+        />
+
+        <AddAccountModal
+          open={isAddAccountModalOpen}
+          onOpenChange={(open: any) => !open && closeAddAccountModal()}
+        />
+
+        <AddAssetModal
+          open={isAddAssetModalOpen}
+          onOpenChange={(open: any) => !open && closeAddAssetModal()}
+        />
       </div>
-
-      <AddMarketModal
-        open={isAddMarketModalOpen}
-        onOpenChange={(open: any) => !open && closeAddMarketModal()}
-        onMarketAdded={handleMarketAdded}
-      />
-
-      <AddOperatorModal
-        open={isAddOperatorModalOpen}
-        onOpenChange={(open: any) => !open && closeAddOperatorModal()}
-      />
-
-      <AddAccountModal
-        open={isAddAccountModalOpen}
-        onOpenChange={(open: any) => !open && closeAddAccountModal()}
-      />
-
-      <AddAssetModal
-        open={isAddAssetModalOpen}
-        onOpenChange={(open: any) => !open && closeAddAssetModal()}
-      />
     </div>
   );
 }
